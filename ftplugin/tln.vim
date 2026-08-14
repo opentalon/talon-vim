@@ -1,4 +1,4 @@
-" Per-buffer settings for .talon files.
+" Per-buffer settings for .tln files.
 if exists("b:did_ftplugin") | finish | endif
 let b:did_ftplugin = 1
 
